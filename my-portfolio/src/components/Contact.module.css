@@ -1,0 +1,41 @@
+.contact {
+  padding: 120px 0;
+  background: #1a1a2e;
+  color: white;
+  text-align: center;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+.contact h2 {
+  font-size: 1.3rem;
+  margin-bottom: 2rem;
+  opacity: 0.9;
+}
+
+.email {
+  display: inline-block;
+  font-size: 2rem;
+  color: #00d4ff;
+  text-decoration: none;
+  margin-bottom: 3rem;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+.email:hover {
+  color: #00ffdd;
+}
+
+.social a {
+  color: white;
+  font-size: 1.4rem;
+  margin-right: 2rem;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+.social a:hover {
+  color: #00d4ff;
+}

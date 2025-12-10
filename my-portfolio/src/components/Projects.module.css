@@ -1,0 +1,83 @@
+.projects {
+  padding: 100px 0;
+  background: white;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.projects h2 {
+  text-align: center;
+  font-size: 3rem;
+  margin-bottom: 3rem;
+  color: #1a1a2e;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 2rem;
+}
+
+.card {
+  background: #f0f0f0;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+.cardContent {
+  padding: 2rem;
+}
+.cardContent h3 {
+  font-size: 1.6rem;
+  margin-bottom: 1rem;
+  color: #1a1a2e;
+}
+
+.cardContent p {
+  color: #666;
+  margin-bottom: 1.5rem;
+}
+
+.tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 1.5rem;
+}
+
+.tech span {
+  background: #e0e7ff;
+  color: #667eea;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+}
+
+.links {
+  display: flex;
+  gap: 1rem;
+}
+.links a {
+  color: #667eea;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+.links a:hover {
+  color: #764ba2;
+}
+.links a:first-child::after {
+  content: " | ";
+  margin-left: 1rem;
+  color: #ccc;
+}
