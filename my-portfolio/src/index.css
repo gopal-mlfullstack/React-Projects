@@ -1,3 +1,4 @@
+/* Base Styles */
 * {
   margin: 0;
   padding: 0;
@@ -7,8 +8,27 @@
 html {
   scroll-behavior: smooth;
 }
+
+.dark {
+  background: #0f0f1e;
+  color: #e0e;
+}
+
+.dark .about {
+  background: #1a1a2e;
+  color: #eee;
+}
+.dark .projects {
+  background: #111;
+}
+.dark .skills span {
+  background: #764ba2;
+}
+
 body {
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
   line-height: 1.6;
   color: #333;
+  background: #ffffff;
+  transition: background 0.3s ease, color 0.3s ease;
 }

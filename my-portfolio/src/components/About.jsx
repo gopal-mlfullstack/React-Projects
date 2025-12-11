@@ -8,13 +8,13 @@ function About() {
         <div className={styles.content}>
           <div className={styles.text}>
             <p>
-              Hey! I'm passionate developler currently mastering React on Arch
+              Hey! I'm a passionate developer currently mastering React on Arch
               Linux. I love clean code, open-source, and building things that
               live on the web.
             </p>
             <p>
-              When I'm not Programming, you can find me tweaking my riced i3wm
-              setup, exploring new packages on the AUR, or drinking way to much
+              When I'm not coding, you can find me tweaking my riced i3wm setup,
+              exploring new packages on the AUR, or drinking way too much
               coffee.
             </p>
             <div className={styles.skills}>
@@ -27,10 +27,11 @@ function About() {
               <span>Git</span>
             </div>
           </div>
+
           <div className={styles.image}>
             <div className={styles.outerRing}>
               <img
-                src="src/profile.jpg"
+                src="/profile.jpg"
                 alt="Gopal Mahato"
                 className={styles.profilePic}
               />

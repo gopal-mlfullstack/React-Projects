@@ -1,6 +1,7 @@
 .about {
   padding: 100px 0;
   background: #f8f9fa;
+  transition: all 0.4s ease;
 }
 
 .container {
@@ -37,23 +38,43 @@
 .skills span {
   background: #667eea;
   color: white;
-  padding: 8px 16px;
+  padding: 8px 18px;
   border-radius: 30px;
   font-size: 0.9rem;
+  font-weight: 500;
 }
 
+.image {
+  display: flex;
+  justify-content: center;
+}
 .outerRing {
-  padding: 4px;
+  padding: 6px;
   border-radius: 50%;
-  background: linear-gradient(135deg, #667eea, #764ba2);
-  display: inline-block;
+  background: linear-gradient(45deg, #667eea, #764ba2, #f093fb);
+  background-size: 300% 300%;
+  animation: gradient 8s ease infinite;
+  box-shadow: 0 0 30px rgba(102, 126, 234, 0.5);
 }
 .profilePic {
-  width: 240px;
-  height: 240px;
+  width: 260px;
+  height: 260px;
   border-radius: 50%;
   object-fit: cover;
   display: block;
+  border: 6px solid white;
+}
+
+@keyframes gradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
 }
 
 /*  Responsive  */
@@ -62,7 +83,8 @@
     grid-template-columns: 1fr;
     text-align: center;
   }
-  .about h2 {
-    font-size: 2.5rem;
+  .profilePic {
+    width: 220px;
+    height: 220px;
   }
 }
