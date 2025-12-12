@@ -4,16 +4,29 @@ import About from "./components/About";
 import Projects from "./components/Projects";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
+import ScrollAnimation from "./components/ScrollAnimation";
 
 function App() {
   return (
     <div>
       <Header />
       <Hero />
-      <About />
-      <Projects />
-      <Contact />
-      <Footer />
+
+      <ScrollAnimation>
+        <About />
+      </ScrollAnimation>
+
+      <ScrollAnimation>
+        <Projects />
+      </ScrollAnimation>
+
+      <ScrollAnimation>
+        <Contact />
+      </ScrollAnimation>
+
+      <ScrollAnimation>
+        <Footer />
+      </ScrollAnimation>
     </div>
   );
 }

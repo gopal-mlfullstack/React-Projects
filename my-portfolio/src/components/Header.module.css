@@ -5,7 +5,7 @@
   position: fixed;
   width: 100%;
   top: 0;
-  z-index: 100;
+  z-index: 1000;
 }
 
 .nav {
@@ -15,24 +15,83 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
+  min-height: 70px;
 }
 
-.nav h2 {
-  font-size: 1.8rem;
-}
-.nav ul {
+/* Desktop menu */
+.menu {
   list-style: none;
   display: flex;
   gap: 2rem;
 }
 
+/* Links */
 .nav a {
   color: white;
   text-decoration: none;
   font-weight: 500;
-  transition: color 0.3s;
 }
 
-.nav a:hover {
-  color: #00d4ff;
+.nav h2 {
+  font-size: 1.8rem;
+  background: linear-gradient(90deg, #00d4ff, #667eea);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Hamburger hidden on desktop */
+.hamburger {
+  display: none;
+}
+
+.hamburger div {
+  width: 28px;
+  height: 3px;
+  background: white;
+  margin: 5px 0;
+  transition: 0.3s ease;
+}
+
+/* Default bar state */
+.bar1,
+.bar2,
+.bar3 {
+  transform: none;
+  opacity: 1;
+}
+
+/* Active animation */
+.bar1Active {
+  transform: rotate(45deg) translate(5px, 6px);
+}
+.bar2Active {
+  opacity: 0;
+}
+.bar3Active {
+  transform: rotate(-45deg) translate(6px, -6px);
+}
+
+/* MOBILE MENU */
+@media (max-width: 768px) {
+  .menu {
+    display: none;
+    flex-direction: column;
+    gap: 1.5rem;
+    position: absolute;
+    top: 70px;
+    right: 0;
+    background: #1a1a2e;
+    width: 100%;
+    padding: 1.5rem 0;
+    text-align: center;
+  }
+
+  .menuOpen {
+    display: flex;
+  }
+
+  .hamburger {
+    display: block;
+    cursor: pointer;
+  }
 }

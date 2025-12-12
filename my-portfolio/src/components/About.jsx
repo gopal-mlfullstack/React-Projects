@@ -8,14 +8,21 @@ function About() {
         <div className={styles.content}>
           <div className={styles.text}>
             <p>
-              Hey! I'm a passionate developer currently mastering React on Arch
-              Linux. I love clean code, open-source, and building things that
-              live on the web.
+              Hi! I'm Gopal Mahato — a passionate developer who loves building
+              fast, clean, and user-friendly applications. I’m currently
+              mastering React, Next.js, Node.js, and PostgreSQL, and I enjoy
+              working on projects that make me learn something new every day.
             </p>
             <p>
-              When I'm not coding, you can find me tweaking my riced i3wm setup,
-              exploring new packages on the AUR, or drinking way too much
-              coffee.
+              I use Arch Linux as my main development system, and I’m always
+              exploring tools, open-source projects, and modern web
+              technologies. I also have growing interest in DevOps, cloud
+              computing, and the AI era technologies that shape the future of
+              software development.
+            </p>
+            <p>
+              I believe in writing clean code, learning constantly, and building
+              things that actually help people.
             </p>
             <div className={styles.skills}>
               <span>React</span>
